@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* NOVO: Fundo com gradiente vibrante */
+    background: linear-gradient(135deg, #FF6B6B, #FFD93D, #6BCB77); /* Cores quentes e alegres */
+    background-size: 400% 400%; /* Para que a animação tenha espaço */
+    animation: gradientAnimation 15s ease infinite; /* Animação de gradiente */
+    min-height: 100vh; /* Garante que o gradiente preencha a tela toda */
+    display: flex; /* Para centralizar o conteúdo */
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+}
+
+/* Animação do gradiente */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* Deixa o fundo do Card um pouco diferente, mas agora com transparência */
+.card {
+    background-color: rgba(255, 255, 255, 0.9); /* Fundo branco com um pouco de transparência */
+    border-radius: 15px; /* Bordas arredondadas */
+    backdrop-filter: blur(5px); /* Efeito de vidro embaçado (moderno!) */
+}
+
+/* Ajusta o título para contrastar com o fundo */
+h1 {
+    color: #ffffff !important; /* Branco para o título, para destacar no gradiente */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); /* Sombra para o título */
+}
+
+/* Estilo para a frase exibida */
+#frase-display {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333333; /* Cor mais escura para o texto da frase */
+    font-weight: 600; /* Texto da frase mais forte */
+}
+
+/* Botão com gradiente e efeito mais chamativo */
+.btn-primary { /* Agora estamos customizando o btn-primary do Bootstrap */
+    background: linear-gradient(45deg, #007bff, #00C6FF); /* Gradiente azul para o botão */
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px); /* Eleva o botão um pouco mais */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2); /* Sombra mais pronunciada */
+    background: linear-gradient(45deg, #00C6FF, #007bff); /* Inverte o gradiente no hover */
+}
